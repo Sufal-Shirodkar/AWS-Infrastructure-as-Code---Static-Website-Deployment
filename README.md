@@ -163,6 +163,26 @@ http://<EC2-Public-IP>
 
 ---
 
+## Screenshots
+
+### VPC Stack - CloudFormation
+
+![VPC Stack CloudFormation](screenshots/vpc_stack_cloudformation.png)
+
+### EC2 Stack - CloudFormation
+
+![EC2 Stack CloudFormation](screenshots/ec2_stack_cloudformation.png)
+
+### EC2 Instance
+
+![EC2 Instance](screenshots/ec2_instance.png)
+
+### EC2 Login Terminal
+
+![EC2 Login Terminal](screenshots/ec2_login_terminal.png)
+
+---
+
 ## Learning Outcomes
 
 Through this project I gained hands-on experience with:
